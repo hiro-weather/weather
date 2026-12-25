@@ -4,59 +4,59 @@ PRODID:-//hiro-weather//Weather//
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:weather-20261225@hiro-weather
-DTSTAMP:20261225T084526Z
+DTSTAMP:20261225T160748Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
-SUMMARY:☔ 3.5° / -2.4°  21.2mm
-DESCRIPTION:最高気温: 3.5°C\n最低気温: -2.4°C\n降水量: 21.2mm\n想定標高: 1350m\nモデル標高: 1131m標高補正: -1.4℃\n
+SUMMARY:☁️ 0.8° / -10.5°  0.0mm
+DESCRIPTION:最高気温: 0.8°C\n最低気温: -10.5°C\n降水量: 0.0mm\n想定標高: 1350m\nモデル標高: 1131m標高補正: -1.4℃\n
 END:VEVENT
 BEGIN:VEVENT
 UID:weather-20261226@hiro-weather
-DTSTAMP:20261225T084526Z
+DTSTAMP:20261225T160748Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
-SUMMARY:🌤️ 0.5° / -10.5°  0.0mm
-DESCRIPTION:最高気温: 0.5°C\n最低気温: -10.5°C\n降水量: 0.0mm\n想定標高: 1350m\nモデル標高: 1131m標高補正: -1.4℃\n
+SUMMARY:🌤️ -4.6° / -11.3°  0.0mm
+DESCRIPTION:最高気温: -4.6°C\n最低気温: -11.3°C\n降水量: 0.0mm\n想定標高: 1350m\nモデル標高: 1131m標高補正: -1.4℃\n
 END:VEVENT
 BEGIN:VEVENT
 UID:weather-20261227@hiro-weather
-DTSTAMP:20261225T084526Z
+DTSTAMP:20261225T160748Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
-SUMMARY:🌤️ -4.6° / -11.1°  0.0mm
-DESCRIPTION:最高気温: -4.6°C\n最低気温: -11.1°C\n降水量: 0.0mm\n想定標高: 1350m\nモデル標高: 1131m標高補正: -1.4℃\n
+SUMMARY:☁️ -0.1° / -8.6°  0.0mm
+DESCRIPTION:最高気温: -0.1°C\n最低気温: -8.6°C\n降水量: 0.0mm\n想定標高: 1350m\nモデル標高: 1131m標高補正: -1.4℃\n
 END:VEVENT
 BEGIN:VEVENT
 UID:weather-20261228@hiro-weather
-DTSTAMP:20261225T084526Z
+DTSTAMP:20261225T160748Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
-SUMMARY:☁️ -0.2° / -8.6°  0.0mm
-DESCRIPTION:最高気温: -0.2°C\n最低気温: -8.6°C\n降水量: 0.0mm\n想定標高: 1350m\nモデル標高: 1131m標高補正: -1.4℃\n
+SUMMARY:🌡️ 1.6° / -7.1°  0.2mm
+DESCRIPTION:最高気温: 1.6°C\n最低気温: -7.1°C\n降水量: 0.2mm\n想定標高: 1350m\nモデル標高: 1131m標高補正: -1.4℃\n
 END:VEVENT
 BEGIN:VEVENT
 UID:weather-20261229@hiro-weather
-DTSTAMP:20261225T084526Z
+DTSTAMP:20261225T160748Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
-SUMMARY:❄️ 1.6° / -6.8°  0.3mm
-DESCRIPTION:最高気温: 1.6°C\n最低気温: -6.8°C\n降水量: 0.3mm\n想定標高: 1350m\nモデル標高: 1131m標高補正: -1.4℃\n
+SUMMARY:🌫️ 0.6° / -10.6°  0.0mm
+DESCRIPTION:最高気温: 0.6°C\n最低気温: -10.6°C\n降水量: 0.0mm\n想定標高: 1350m\nモデル標高: 1131m標高補正: -1.4℃\n
 END:VEVENT
 BEGIN:VEVENT
 UID:weather-20261230@hiro-weather
-DTSTAMP:20261225T084526Z
+DTSTAMP:20261225T160748Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
-SUMMARY:🌫️ -0.0° / -10.8°  0.0mm
-DESCRIPTION:最高気温: -0.0°C\n最低気温: -10.8°C\n降水量: 0.0mm\n想定標高: 1350m\nモデル標高: 1131m標高補正: -1.4℃\n
+SUMMARY:🌡️ 1.9° / -9.8°  2.6mm
+DESCRIPTION:最高気温: 1.9°C\n最低気温: -9.8°C\n降水量: 2.6mm\n想定標高: 1350m\nモデル標高: 1131m標高補正: -1.4℃\n
 END:VEVENT
 BEGIN:VEVENT
 UID:weather-20261231@hiro-weather
-DTSTAMP:20261225T084526Z
+DTSTAMP:20261225T160748Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-SUMMARY:🌡️ 1.1° / -10.9°  3.2mm
-DESCRIPTION:最高気温: 1.1°C\n最低気温: -10.9°C\n降水量: 3.2mm\n想定標高: 1350m\nモデル標高: 1131m標高補正: -1.4℃\n
+SUMMARY:🌡️ 4.4° / -10.5°  19.4mm
+DESCRIPTION:最高気温: 4.4°C\n最低気温: -10.5°C\n降水量: 19.4mm\n想定標高: 1350m\nモデル標高: 1131m標高補正: -1.4℃\n
 END:VEVENT
 
 END:VCALENDAR
